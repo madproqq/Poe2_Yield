@@ -3,7 +3,7 @@
 **Know what your farming is worth.**  
 **Узнайте, сколько приносит ваш фарм.**
 
-Free Windows x64 companion for Path of Exile 2 · First public beta 0.1
+Free Windows x64 companion for Path of Exile 2 · Public beta 0.1.1
 
 [English](#english) · [Русский](#русский)
 
@@ -23,12 +23,12 @@ Estimates are not guaranteed market prices. Recognition errors and incomplete sc
 
 ### Download and installation
 
-1. Open the repository's **Releases** section and download `Poe2_Yield_v0.1_windows_x64.zip`.
+1. Open the repository's **Releases** section and download `Poe2_Yield_v0.1.1_windows_x64.zip`.
 2. Compare the ZIP's SHA-256 with the checksum provided for the release.
 3. Extract the entire archive to a folder you control. Keep the runtime directory next to `Poe2_Yield.exe`.
 4. Launch `Poe2_Yield.exe`. Choose your language and capture settings.
 
-The app checks for future versions through the official GitHub Releases API at startup when idle. Click **Update** to download and verify the archive (GitHub SHA-256 digests and the release manifest). Click **Restart** after finishing your map and analysis. No account sign-in or private credentials are needed. The previous runtime, settings and farming history are retained. You can also download ZIPs manually from Releases.
+From 0.1.1 onward, the app checks for future versions through the permanent numeric repository ID in the official GitHub Releases API at startup when idle. This prevents a GitHub username change from interrupting updates. Click **Update** to download and verify the archive (GitHub SHA-256 digests and the release manifest). Click **Restart** after finishing your map and analysis. No account sign-in or private credentials are needed. The previous runtime, settings and farming history are retained. You can also download ZIPs manually from Releases. If you are still on 0.1 and the GitHub account has already been renamed, download 0.1.1 manually from this repository's Releases.
 
 ### Important: game rules and capture modes
 
@@ -40,7 +40,7 @@ The application does not send input to the game, access process memory, inject c
 
 ### Privacy and feedback
 
-Optional technical diagnostics require separate, explicit first-use consent and can be disabled in Settings. If enabled, the app sends only its version, a fixed diagnostic code, farm/stash scope and aggregate recognition counts to the project's Cloudflare receiver. No screenshots, account or character names, file paths, identifiers, item names, prices or free text are included. Cloudflare processes connection metadata; the app and receiver do not record IP addresses in diagnostic reports. Database records are retained for up to 14 UTC calendar days, plus up to 7 additional days in provider backups. Daily anonymous aggregates are sent to a private project repository and may be retained there for analysis.
+Optional technical diagnostics require separate, explicit first-use consent and can be disabled in Settings. If enabled, the app sends only the recognition diagnostic format version (0.1.0 for both 0.1 and this updater-only bridge), a fixed diagnostic code, farm/stash scope and aggregate recognition counts to the project's Cloudflare receiver. No screenshots, account or character names, file paths, identifiers, item names, prices or free text are included. Cloudflare processes connection metadata; the app and receiver do not record IP addresses in diagnostic reports. Database records are retained for up to 14 UTC calendar days, plus up to 7 additional days in provider backups. Daily anonymous aggregates are sent to a private project repository and may be retained there for analysis.
 
 Report bugs or suggestions through **GitHub Issues**. Include the app version, language, resolution, reproduction steps, and expected and observed behavior. Review all attachments before sharing. Do not include credentials, private messages, account details or other people's information. Manual feedback and automatic diagnostics are independent of screen-capture consent.
 
@@ -67,12 +67,12 @@ Poe2_Yield — небольшой независимый помощник для
 
 ### Установка
 
-1. Откройте раздел **Releases** и скачайте `Poe2_Yield_v0.1_windows_x64.zip`.
+1. Откройте раздел **Releases** и скачайте `Poe2_Yield_v0.1.1_windows_x64.zip`.
 2. Сверьте SHA-256 архива с контрольной суммой, указанной в релизе.
 3. Распакуйте архив целиком в удобную папку. Не отделяйте `Poe2_Yield.exe` от каталога runtime.
 4. Запустите приложение, выберите язык и настройте режим снимков.
 
-Программа проверяет новые версии через официальный GitHub Releases при запуске, если нет активного фарма или анализа. Нажмите **«Обновить»** для скачивания и проверки архива по SHA-256 и манифесту GitHub, затем **«Перезапустить»** после завершения карты и анализа. Старый комплект программы, настройки и история фарма сохраняются. Также можно скачивать ZIP вручную из Releases.
+Начиная с 0.1.1, программа проверяет новые версии через постоянный числовой идентификатор репозитория в официальном GitHub Releases при запуске, если нет активного фарма или анализа. Это позволяет сохранять обновления при смене имени владельца GitHub. Нажмите **«Обновить»** для скачивания и проверки архива по SHA-256 и манифесту GitHub, затем **«Перезапустить»** после завершения карты и анализа. Старый комплект программы, настройки и история фарма сохраняются. Также можно скачивать ZIP вручную из Releases. Если у вас ещё 0.1, а аккаунт уже переименован, скачайте 0.1.1 вручную из Releases этого репозитория.
 
 ### Важно: правила игры и режимы снимков
 
@@ -84,7 +84,7 @@ Poe2_Yield — небольшой независимый помощник для
 
 ### Конфиденциальность и обратная связь
 
-Добровольная техническая диагностика требует отдельного явного согласия при первом использовании и отключается в настройках. При включении в Cloudflare передаются только версия приложения, фиксированный код ошибки, раздел (фарм или склад) и общие числовые показатели распознавания. Снимки экрана, имена аккаунтов и персонажей, пути к файлам, идентификаторы, названия предметов, цены и произвольные тексты не отправляются. Cloudflare обрабатывает сетевые данные соединения; приложение и приёмник не записывают IP-адреса в диагностические отчёты. Записи в базе хранятся до 14 календарных дней UTC, резервные копии провайдера — до 7 дополнительных дней. Ежедневные обезличенные сводки передаются в закрытый репозиторий проекта и могут храниться там для анализа.
+Добровольная техническая диагностика требует отдельного явного согласия при первом использовании и отключается в настройках. При включении в Cloudflare передаются только версия формата диагностики распознавания (0.1.0 для 0.1 и переходного обновления автообновления 0.1.1), фиксированный код ошибки, раздел (фарм или склад) и общие числовые показатели распознавания. Снимки экрана, имена аккаунтов и персонажей, пути к файлам, идентификаторы, названия предметов, цены и произвольные тексты не отправляются. Cloudflare обрабатывает сетевые данные соединения; приложение и приёмник не записывают IP-адреса в диагностические отчёты. Записи в базе хранятся до 14 календарных дней UTC, резервные копии провайдера — до 7 дополнительных дней. Ежедневные обезличенные сводки передаются в закрытый репозиторий проекта и могут храниться там для анализа.
 
 Оставляйте предложения и сообщения об ошибках в **GitHub Issues**. Укажите версию, язык, разрешение экрана, шаги воспроизведения, ожидаемый и фактический результат. Перед отправкой проверяйте вложения; не публикуйте пароли, ключи, личную переписку или данные игроков. Согласие на снимки не является согласием на отправку снимков.
 
@@ -105,3 +105,4 @@ The public repository distributes documentation and the compiled application, no
 
 This product isn't affiliated with or endorsed by Grinding Gear Games in any way.  
 Проект не связан с Grinding Gear Games и не одобрен компанией.
+
